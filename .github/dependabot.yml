@@ -1,7 +1,7 @@
 version: 2
 updates:
-  # Dépendances npm
-  - package-ecosystem: "npm"
+  # Dépendances (Bun, bun.lock)
+  - package-ecosystem: "bun"
     directory: "/"
     schedule:
       interval: "weekly"
