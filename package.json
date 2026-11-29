@@ -19,12 +19,12 @@
     "cache:avatars": "tsx preset/scripts/cacheAvatars.ts"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.6",
-    "@astrojs/rss": "^4.0.14",
-    "@astrojs/vercel": "^9.0.5",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/rss": "^4.0.19",
+    "@astrojs/vercel": "^11.0.22",
     "@waline/client": "^3.8.0",
-    "astro": "^5.16.3",
-    "astro-pure": "^1.4.1",
+    "astro": "^7.4.13",
+    "astro-pure": "^1.4.9",
     "katex": "^0.16.25",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0",
