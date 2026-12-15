@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.7.0",
-    "@typescript-eslint/parser": "^8.48.1",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.1.0",
     "eslint-plugin-astro": "^1.5.0",
     "prettier": "^3.7.4",
